@@ -6,7 +6,7 @@ const collections = {
     title: 'An easy favorite, found.',
     copy: 'Relaxed silhouettes, thoughtful details, and pieces that make getting dressed feel effortless.',
     links: [['Shop women’s favorites', 'https://wendylovesthis.com/collections/womens'], ['Shop accessories', 'https://wendylovesthis.com/collections/accessories']],
-    image: 'images/IMG_0056.JPG',
+    image: 'IMG_0056.JPG',
     alt: 'Jewelry and accessories displayed at Wendy & June'
   },
   wear: {
@@ -14,7 +14,7 @@ const collections = {
     title: 'Made for the getaway feeling.',
     copy: 'Easy, breathable pieces and expressive prints that move from beach days to dinner and everywhere between.',
     links: [['Explore resort wear', 'https://wendylovesthis.com/collections/beach'], ['Shop the collection', 'https://wendylovesthis.com/']],
-    image: 'images/IMG_0017.JPG',
+    image: 'IMG_0017.JPG',
     alt: 'A shopper browsing clothing and gifts inside the store'
   },
   gift: {
@@ -22,15 +22,15 @@ const collections = {
     title: 'A little something lovely.',
     copy: 'Explore the home and gift edit, alongside accessories and thoughtful finds for a just-because moment.',
     links: [['Browse home & gifts', 'https://wendylovesthis.com/collections/home-gifts'], ['Shop accessories', 'https://wendylovesthis.com/collections/accessories']],
-    image: 'images/IMG_0056.JPG',
+    image: 'IMG_0056.JPG',
     alt: 'Jewelry and accessories displayed at Wendy & June'
   }
 };
 
 const photos = {
-  shopper: 'images/IMG_0017.JPG',
-  storefront: 'images/IMG_0088.JPG',
-  jewelry: 'images/IMG_0056.JPG'
+  shopper: 'IMG_0017.JPG',
+  storefront: 'IMG_0088.JPG',
+  jewelry: 'IMG_0056.JPG'
 };
 
 app.innerHTML = `
